@@ -52,7 +52,7 @@ I'm Aaditya, a computer science student at SIT Nagpur, graduating in 2027. I bui
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/statistics/narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/statistics/narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/statistics/wide-dark.svg">
-  <img src="assets/statistics/wide-light.svg" width="100%" alt="387 contributions in the past year on 54 active days, across 25 public repositories. Busiest month: October, with 153. Main languages: Python 41%, TypeScript 29%, JavaScript 18%, HTML 7%.">
+  <img src="assets/statistics/wide-light.svg" width="100%" alt="386 contributions in the past year on 55 active days, across 26 public repositories. Busiest month: October, with 153. Main languages: Python 39%, TypeScript 30%, JavaScript 18%, HTML 7%.">
 </picture>
 <!-- output:end -->
 
