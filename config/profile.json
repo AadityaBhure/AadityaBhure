@@ -1,0 +1,20 @@
+{
+  "login": "AadityaBhure",
+  "name": ["Aaditya", "Bhure"],
+  "brand": "Vogelkop27",
+  "positioning": ["Software Engineer · AI Systems", "Simulation Engineering"],
+  "log": {
+    "entries": 5,
+    "ignoreRepositories": ["AadityaBhure"],
+    "ignoreTypes": ["chore", "docs", "style", "ci", "build", "test"],
+    "names": {
+      "multimodal-graphrag-controlled-study": "GraphRAG study",
+      "HealthCare-Readmission-Analytics": "Readmission analytics",
+      "Sarthak-Creations-OMS": "Sarthak Creations OMS",
+      "Project-Labs": "Project Labs",
+      "Project-Realms": "Project Realms",
+      "Research-AI": "Research AI",
+      "pillar-protocol": "Pillar Protocol"
+    }
+  }
+}

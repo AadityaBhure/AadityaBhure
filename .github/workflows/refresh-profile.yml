@@ -1,0 +1,39 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "17 1 * * *" # 06:47 in Nagpur
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["config/**", "scripts/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+
+jobs:
+  refresh:
+    # Pushes made with GITHUB_TOKEN never start workflows; this is a second guard.
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Test the generators
+        run: npm test
+      - name: Read public activity and redraw
+        run: npm run refresh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit only if something changed
+        run: |
+          git add README.md assets data
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh activity"
+          git pull --rebase
+          git push

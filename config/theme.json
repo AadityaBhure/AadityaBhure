@@ -1,0 +1,4 @@
+{
+  "dark":  { "background": "#0D1117", "surface": "#161B22", "line": "#4D5661", "edge": "#8B949E", "text": "#F0F6FC", "muted": "#8B949E", "signal": "#FF6B35", "cyan": "#58D5E8" },
+  "light": { "background": "#FFFFFF", "surface": "#F6F8FA", "line": "#AFB8C1", "edge": "#59636E", "text": "#1F2328", "muted": "#59636E", "signal": "#C4420D", "cyan": "#0B7285" }
+}
