@@ -52,7 +52,7 @@ I'm Aaditya, a computer science student at SIT Nagpur, graduating in 2027. I bui
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/statistics/narrow-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/statistics/narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/statistics/wide-dark.svg">
-  <img src="assets/statistics/wide-light.svg" width="100%" alt="393 contributions in the past year on 56 active days, across 26 public repositories. Busiest month: October, with 153. Main languages: TypeScript 42%, Python 33%, JavaScript 15%, HTML 6%.">
+  <img src="assets/statistics/wide-light.svg" width="100%" alt="395 contributions in the past year on 56 active days, across 26 public repositories. Busiest month: October, with 153. Main languages: TypeScript 43%, Python 32%, JavaScript 15%, HTML 6%.">
 </picture>
 <!-- output:end -->
 
@@ -76,7 +76,7 @@ I'm Aaditya, a computer science student at SIT Nagpur, graduating in 2027. I bui
 <!-- log:start -->
 | Date | Change |
 | :-- | :-- |
-| 30&nbsp;Dec | **[Project Realms](https://github.com/AadityaBhure/Project-Realms)**<br>[Add things to find at sea to Adrift](https://github.com/AadityaBhure/Project-Realms/commit/06d1073a955e114af5f03f55aabeafe26c55dd70) |
+| 30&nbsp;Dec | **[Project Realms](https://github.com/AadityaBhure/Project-Realms)**<br>[Open Adrift from the homepage](https://github.com/AadityaBhure/Project-Realms/commit/287f9452bf7a72c2ea2d92d75315e977a0ffe278) |
 | 29&nbsp;Dec | **[Project Labs](https://github.com/AadityaBhure/Project-Labs)**<br>[Add World settings to Aboard and show it on the homepage](https://github.com/AadityaBhure/Project-Labs/commit/6342acabc8a51811f0f836c27bbd0e9621e53a32) |
 | 1&nbsp;Dec | **[GraphRAG study](https://github.com/AadityaBhure/multimodal-graphrag-controlled-study)**<br>[Data in Brief article with the Zenodo DOI 10.5281/zenodo.24719269](https://github.com/AadityaBhure/multimodal-graphrag-controlled-study/commit/77c492135d074804483bcaca1e68f1ab6c06054d) |
 | 13&nbsp;Nov | **[Sarthak Creations OMS](https://github.com/AadityaBhure/Sarthak-Creations-OMS)**<br>[Add downloadable Excel import templates](https://github.com/AadityaBhure/Sarthak-Creations-OMS/commit/e711a19e79411cdc9bf5ec23363f5a11c61590b8) |
